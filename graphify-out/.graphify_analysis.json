@@ -1,0 +1,176 @@
+{
+  "communities": {
+    "0": [
+      "action_payment",
+      "api_razorpay_webhook",
+      "component_bottom_nav",
+      "component_cart_drawer",
+      "component_checkout_drawer",
+      "component_footer",
+      "component_header",
+      "component_search_overlay",
+      "layout_store",
+      "lib_lucide",
+      "service_order",
+      "store_cart",
+      "store_ui",
+      "ui_dialog",
+      "ui_sheet"
+    ],
+    "1": [
+      "component_product_card",
+      "component_product_detail_client",
+      "component_product_gallery",
+      "component_share_button",
+      "component_size_selector",
+      "page_product_detail",
+      "page_wishlist",
+      "store_wishlist",
+      "ui_button"
+    ],
+    "2": [
+      "component_category_pills",
+      "component_featured_collection",
+      "component_flash_sale",
+      "component_hero_banner",
+      "lib_embla_carousel",
+      "page_home",
+      "service_product"
+    ],
+    "3": [
+      "component_filter_panel",
+      "component_product_grid",
+      "component_product_grid_client",
+      "lib_framer_motion",
+      "page_categories",
+      "page_products",
+      "ui_slider"
+    ],
+    "4": [
+      "adapter_cj",
+      "provider_cj",
+      "provider_interface",
+      "provider_mock",
+      "provider_supabase",
+      "sync_cj"
+    ],
+    "5": [
+      "layout_root",
+      "lib_nextjs",
+      "lib_utils"
+    ],
+    "6": [
+      "config_postcss"
+    ],
+    "7": [
+      "config_eslint"
+    ],
+    "8": [
+      "config_next"
+    ],
+    "9": [
+      "types_index"
+    ],
+    "10": [
+      "page_account"
+    ],
+    "11": [
+      "page_about"
+    ],
+    "12": [
+      "page_contact"
+    ],
+    "13": [
+      "page_privacy"
+    ],
+    "14": [
+      "page_cookies"
+    ],
+    "15": [
+      "page_terms"
+    ],
+    "16": [
+      "page_404"
+    ],
+    "17": [
+      "ui_badge"
+    ],
+    "18": [
+      "ui_separator"
+    ],
+    "19": [
+      "ui_scroll_area"
+    ],
+    "20": [
+      "ui_skeleton"
+    ],
+    "21": [
+      "hook_product_data"
+    ],
+    "22": [
+      "lib_mock_data"
+    ],
+    "23": [
+      "doc_readme"
+    ]
+  },
+  "cohesion": {},
+  "god_nodes": [],
+  "surprises": [
+    {
+      "source": "HomePage",
+      "target": "ProductGrid",
+      "source_files": [
+        "",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "renders",
+      "note": "Bridges community 2 \u2192 community 3"
+    },
+    {
+      "source": "ProductDetail",
+      "target": "product-service",
+      "source_files": [
+        "",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "uses",
+      "note": "Bridges community 1 \u2192 community 2"
+    },
+    {
+      "source": "Header",
+      "target": "useWishlistStore",
+      "source_files": [
+        "",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "uses",
+      "note": "Bridges community 0 \u2192 community 1"
+    },
+    {
+      "source": "ProductGrid",
+      "target": "ProductCard",
+      "source_files": [
+        "",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "renders",
+      "note": "Bridges community 3 \u2192 community 1"
+    },
+    {
+      "source": "product-service",
+      "target": "IProductProvider",
+      "source_files": [
+        "",
+        ""
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "uses",
+      "note": "Bridges community 2 \u2192 community 4"
+    }
+  ]
+}

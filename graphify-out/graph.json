@@ -1,0 +1,887 @@
+{
+  "directed": false,
+  "multigraph": false,
+  "graph": {},
+  "nodes": [
+    {
+      "label": "PostCSS Configuration",
+      "file_type": "code",
+      "description": "Tailwind CSS PostCSS plugin configuration",
+      "id": "config_postcss"
+    },
+    {
+      "label": "ESLint Configuration",
+      "file_type": "code",
+      "description": "Next.js core web vitals and TypeScript ESLint rules",
+      "id": "config_eslint"
+    },
+    {
+      "label": "Next.js Configuration",
+      "file_type": "code",
+      "description": "Next.js image remote patterns",
+      "id": "config_next"
+    },
+    {
+      "label": "Type Definitions",
+      "file_type": "code",
+      "description": "Product, Cart, Order, Category, Filter types",
+      "id": "types_index"
+    },
+    {
+      "label": "HomePage",
+      "file_type": "code",
+      "description": "Home page with hero, categories, products, flash sale",
+      "id": "page_home"
+    },
+    {
+      "label": "ProductsPage",
+      "file_type": "code",
+      "description": "Products listing with filters",
+      "id": "page_products"
+    },
+    {
+      "label": "ProductDetail",
+      "file_type": "code",
+      "description": "Product detail page",
+      "id": "page_product_detail"
+    },
+    {
+      "label": "CategoryPage",
+      "file_type": "code",
+      "description": "Category products page",
+      "id": "page_categories"
+    },
+    {
+      "label": "WishlistPage",
+      "file_type": "code",
+      "description": "Wishlist page",
+      "id": "page_wishlist"
+    },
+    {
+      "label": "AccountPage",
+      "file_type": "code",
+      "description": "Account page",
+      "id": "page_account"
+    },
+    {
+      "label": "AboutPage",
+      "file_type": "code",
+      "description": "About page",
+      "id": "page_about"
+    },
+    {
+      "label": "ContactPage",
+      "file_type": "code",
+      "description": "Contact page",
+      "id": "page_contact"
+    },
+    {
+      "label": "PrivacyPage",
+      "file_type": "code",
+      "description": "Privacy page",
+      "id": "page_privacy"
+    },
+    {
+      "label": "CookiesPage",
+      "file_type": "code",
+      "description": "Cookies page",
+      "id": "page_cookies"
+    },
+    {
+      "label": "TermsPage",
+      "file_type": "code",
+      "description": "Terms page",
+      "id": "page_terms"
+    },
+    {
+      "label": "NotFound",
+      "file_type": "code",
+      "description": "404 page",
+      "id": "page_404"
+    },
+    {
+      "label": "RootLayout",
+      "file_type": "code",
+      "description": "Root layout with fonts and metadata",
+      "id": "layout_root"
+    },
+    {
+      "label": "StoreLayout",
+      "file_type": "code",
+      "description": "Store layout wrapper",
+      "id": "layout_store"
+    },
+    {
+      "label": "Header",
+      "file_type": "code",
+      "description": "Sticky navigation header",
+      "id": "component_header"
+    },
+    {
+      "label": "Footer",
+      "file_type": "code",
+      "description": "Footer",
+      "id": "component_footer"
+    },
+    {
+      "label": "BottomNav",
+      "file_type": "code",
+      "description": "Mobile bottom nav",
+      "id": "component_bottom_nav"
+    },
+    {
+      "label": "CartDrawer",
+      "file_type": "code",
+      "description": "Slide-out cart",
+      "id": "component_cart_drawer"
+    },
+    {
+      "label": "CheckoutDrawer",
+      "file_type": "code",
+      "description": "Checkout drawer with payment",
+      "id": "component_checkout_drawer"
+    },
+    {
+      "label": "SearchOverlay",
+      "file_type": "code",
+      "description": "Full-screen search",
+      "id": "component_search_overlay"
+    },
+    {
+      "label": "HeroBanner",
+      "file_type": "code",
+      "description": "Hero carousel",
+      "id": "component_hero_banner"
+    },
+    {
+      "label": "CategoryPills",
+      "file_type": "code",
+      "description": "Category filter pills",
+      "id": "component_category_pills"
+    },
+    {
+      "label": "ProductGrid",
+      "file_type": "code",
+      "description": "Product grid",
+      "id": "component_product_grid"
+    },
+    {
+      "label": "ProductGridClient",
+      "file_type": "code",
+      "description": "Product grid client animation",
+      "id": "component_product_grid_client"
+    },
+    {
+      "label": "FlashSaleBanner",
+      "file_type": "code",
+      "description": "Flash sale banner",
+      "id": "component_flash_sale"
+    },
+    {
+      "label": "FeaturedCollection",
+      "file_type": "code",
+      "description": "Featured collection",
+      "id": "component_featured_collection"
+    },
+    {
+      "label": "ProductCard",
+      "file_type": "code",
+      "description": "Product card",
+      "id": "component_product_card"
+    },
+    {
+      "label": "ProductDetailClient",
+      "file_type": "code",
+      "description": "Product detail client",
+      "id": "component_product_detail_client"
+    },
+    {
+      "label": "ProductImageGallery",
+      "file_type": "code",
+      "description": "Product gallery",
+      "id": "component_product_gallery"
+    },
+    {
+      "label": "SizeSelector",
+      "file_type": "code",
+      "description": "Size selector",
+      "id": "component_size_selector"
+    },
+    {
+      "label": "FilterPanel",
+      "file_type": "code",
+      "description": "Product filters",
+      "id": "component_filter_panel"
+    },
+    {
+      "label": "ShareButton",
+      "file_type": "code",
+      "description": "Product share",
+      "id": "component_share_button"
+    },
+    {
+      "label": "Button",
+      "file_type": "code",
+      "description": "Button component",
+      "id": "ui_button"
+    },
+    {
+      "label": "Dialog",
+      "file_type": "code",
+      "description": "Modal/dialog",
+      "id": "ui_dialog"
+    },
+    {
+      "label": "Sheet",
+      "file_type": "code",
+      "description": "Drawer/sheet",
+      "id": "ui_sheet"
+    },
+    {
+      "label": "Badge",
+      "file_type": "code",
+      "description": "Badge",
+      "id": "ui_badge"
+    },
+    {
+      "label": "Separator",
+      "file_type": "code",
+      "description": "Divider",
+      "id": "ui_separator"
+    },
+    {
+      "label": "ScrollArea",
+      "file_type": "code",
+      "description": "Scroll area",
+      "id": "ui_scroll_area"
+    },
+    {
+      "label": "Slider",
+      "file_type": "code",
+      "description": "Slider/range",
+      "id": "ui_slider"
+    },
+    {
+      "label": "SkeletonCard",
+      "file_type": "code",
+      "description": "Loading skeleton",
+      "id": "ui_skeleton"
+    },
+    {
+      "label": "useCartStore",
+      "file_type": "code",
+      "description": "Cart Zustand store",
+      "id": "store_cart"
+    },
+    {
+      "label": "useWishlistStore",
+      "file_type": "code",
+      "description": "Wishlist Zustand store",
+      "id": "store_wishlist"
+    },
+    {
+      "label": "useUIStore",
+      "file_type": "code",
+      "description": "UI state store",
+      "id": "store_ui"
+    },
+    {
+      "label": "product-service",
+      "file_type": "code",
+      "description": "Product service",
+      "id": "service_product"
+    },
+    {
+      "label": "order-service",
+      "file_type": "code",
+      "description": "Order service",
+      "id": "service_order"
+    },
+    {
+      "label": "useProductData",
+      "file_type": "code",
+      "description": "Product data hooks",
+      "id": "hook_product_data"
+    },
+    {
+      "label": "Payment Actions",
+      "file_type": "code",
+      "description": "Server payment actions",
+      "id": "action_payment"
+    },
+    {
+      "label": "IProductProvider",
+      "file_type": "code",
+      "description": "Provider interface",
+      "id": "provider_interface"
+    },
+    {
+      "label": "CJ Provider",
+      "file_type": "code",
+      "description": "CJ Dropshipping provider",
+      "id": "provider_cj"
+    },
+    {
+      "label": "Mock Provider",
+      "file_type": "code",
+      "description": "Mock data provider",
+      "id": "provider_mock"
+    },
+    {
+      "label": "Supabase Provider",
+      "file_type": "code",
+      "description": "Supabase provider",
+      "id": "provider_supabase"
+    },
+    {
+      "label": "CJ Adapter",
+      "file_type": "code",
+      "description": "CJ API adapter",
+      "id": "adapter_cj"
+    },
+    {
+      "label": "CJ Sync",
+      "file_type": "code",
+      "description": "CJ sync service",
+      "id": "sync_cj"
+    },
+    {
+      "label": "Utils",
+      "file_type": "code",
+      "description": "Utility functions",
+      "id": "lib_utils"
+    },
+    {
+      "label": "Mock Data",
+      "file_type": "code",
+      "description": "Mock products data",
+      "id": "lib_mock_data"
+    },
+    {
+      "label": "Razorpay Webhook",
+      "file_type": "code",
+      "description": "Razorpay webhook handler",
+      "id": "api_razorpay_webhook"
+    },
+    {
+      "label": "embla-carousel",
+      "file_type": "code",
+      "description": "Carousel library",
+      "id": "lib_embla_carousel"
+    },
+    {
+      "label": "framer-motion",
+      "file_type": "code",
+      "description": "Animation library",
+      "id": "lib_framer_motion"
+    },
+    {
+      "label": "lucide-react",
+      "file_type": "code",
+      "description": "Icon library",
+      "id": "lib_lucide"
+    },
+    {
+      "label": "Next.js",
+      "file_type": "code",
+      "description": "Next.js framework",
+      "id": "lib_nextjs"
+    },
+    {
+      "label": "README",
+      "file_type": "document",
+      "description": "Project documentation",
+      "id": "doc_readme"
+    }
+  ],
+  "edges": [
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "page_home",
+      "_tgt": "component_hero_banner",
+      "source": "page_home",
+      "target": "component_hero_banner"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "page_home",
+      "_tgt": "component_category_pills",
+      "source": "page_home",
+      "target": "component_category_pills"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "page_home",
+      "_tgt": "component_product_grid",
+      "source": "page_home",
+      "target": "component_product_grid"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "page_home",
+      "_tgt": "component_flash_sale",
+      "source": "page_home",
+      "target": "component_flash_sale"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "page_home",
+      "_tgt": "component_featured_collection",
+      "source": "page_home",
+      "target": "component_featured_collection"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "page_home",
+      "_tgt": "service_product",
+      "source": "page_home",
+      "target": "service_product"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "page_products",
+      "_tgt": "component_filter_panel",
+      "source": "page_products",
+      "target": "component_filter_panel"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "page_products",
+      "_tgt": "component_product_grid",
+      "source": "page_products",
+      "target": "component_product_grid"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "page_products",
+      "_tgt": "service_product",
+      "source": "page_products",
+      "target": "service_product"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "page_product_detail",
+      "_tgt": "component_product_detail_client",
+      "source": "page_product_detail",
+      "target": "component_product_detail_client"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "page_product_detail",
+      "_tgt": "service_product",
+      "source": "page_product_detail",
+      "target": "service_product"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "page_categories",
+      "_tgt": "component_filter_panel",
+      "source": "page_categories",
+      "target": "component_filter_panel"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "page_categories",
+      "_tgt": "component_product_grid",
+      "source": "page_categories",
+      "target": "component_product_grid"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "page_wishlist",
+      "_tgt": "component_product_card",
+      "source": "page_wishlist",
+      "target": "component_product_card"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "page_wishlist",
+      "_tgt": "store_wishlist",
+      "source": "page_wishlist",
+      "target": "store_wishlist"
+    },
+    {
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "_src": "layout_root",
+      "_tgt": "lib_nextjs",
+      "source": "layout_root",
+      "target": "lib_nextjs"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "layout_store",
+      "_tgt": "component_header",
+      "source": "layout_store",
+      "target": "component_header"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "layout_store",
+      "_tgt": "component_footer",
+      "source": "layout_store",
+      "target": "component_footer"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "layout_store",
+      "_tgt": "component_bottom_nav",
+      "source": "layout_store",
+      "target": "component_bottom_nav"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "layout_store",
+      "_tgt": "component_cart_drawer",
+      "source": "layout_store",
+      "target": "component_cart_drawer"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "layout_store",
+      "_tgt": "component_checkout_drawer",
+      "source": "layout_store",
+      "target": "component_checkout_drawer"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "layout_store",
+      "_tgt": "component_search_overlay",
+      "source": "layout_store",
+      "target": "component_search_overlay"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_header",
+      "_tgt": "store_cart",
+      "source": "component_header",
+      "target": "store_cart"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_header",
+      "_tgt": "store_wishlist",
+      "source": "component_header",
+      "target": "store_wishlist"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_header",
+      "_tgt": "store_ui",
+      "source": "component_header",
+      "target": "store_ui"
+    },
+    {
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "_src": "component_header",
+      "_tgt": "lib_lucide",
+      "source": "component_header",
+      "target": "lib_lucide"
+    },
+    {
+      "relation": "renders",
+      "confidence": "INFERRED",
+      "_src": "component_header",
+      "_tgt": "ui_dialog",
+      "source": "component_header",
+      "target": "ui_dialog"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_bottom_nav",
+      "_tgt": "store_cart",
+      "source": "component_bottom_nav",
+      "target": "store_cart"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_bottom_nav",
+      "_tgt": "store_wishlist",
+      "source": "component_bottom_nav",
+      "target": "store_wishlist"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_cart_drawer",
+      "_tgt": "store_cart",
+      "source": "component_cart_drawer",
+      "target": "store_cart"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "component_cart_drawer",
+      "_tgt": "ui_sheet",
+      "source": "component_cart_drawer",
+      "target": "ui_sheet"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_checkout_drawer",
+      "_tgt": "store_cart",
+      "source": "component_checkout_drawer",
+      "target": "store_cart"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_checkout_drawer",
+      "_tgt": "store_ui",
+      "source": "component_checkout_drawer",
+      "target": "store_ui"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_checkout_drawer",
+      "_tgt": "service_order",
+      "source": "component_checkout_drawer",
+      "target": "service_order"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "_src": "component_checkout_drawer",
+      "_tgt": "action_payment",
+      "source": "component_checkout_drawer",
+      "target": "action_payment"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "component_checkout_drawer",
+      "_tgt": "ui_sheet",
+      "source": "component_checkout_drawer",
+      "target": "ui_sheet"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_hero_banner",
+      "_tgt": "service_product",
+      "source": "component_hero_banner",
+      "target": "service_product"
+    },
+    {
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "_src": "component_hero_banner",
+      "_tgt": "lib_embla_carousel",
+      "source": "component_hero_banner",
+      "target": "lib_embla_carousel"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_category_pills",
+      "_tgt": "service_product",
+      "source": "component_category_pills",
+      "target": "service_product"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "component_product_grid",
+      "_tgt": "component_product_card",
+      "source": "component_product_grid",
+      "target": "component_product_card"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_product_grid",
+      "_tgt": "component_product_grid_client",
+      "source": "component_product_grid",
+      "target": "component_product_grid_client"
+    },
+    {
+      "relation": "imports",
+      "confidence": "EXTRACTED",
+      "_src": "component_product_grid_client",
+      "_tgt": "lib_framer_motion",
+      "source": "component_product_grid_client",
+      "target": "lib_framer_motion"
+    },
+    {
+      "relation": "links",
+      "confidence": "INFERRED",
+      "_src": "component_product_card",
+      "_tgt": "component_product_detail_client",
+      "source": "component_product_card",
+      "target": "component_product_detail_client"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_product_card",
+      "_tgt": "store_cart",
+      "source": "component_product_card",
+      "target": "store_cart"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_product_card",
+      "_tgt": "store_wishlist",
+      "source": "component_product_card",
+      "target": "store_wishlist"
+    },
+    {
+      "relation": "renders",
+      "confidence": "INFERRED",
+      "_src": "component_product_card",
+      "_tgt": "ui_button",
+      "source": "component_product_card",
+      "target": "ui_button"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "component_product_detail_client",
+      "_tgt": "component_product_gallery",
+      "source": "component_product_detail_client",
+      "target": "component_product_gallery"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "component_product_detail_client",
+      "_tgt": "component_size_selector",
+      "source": "component_product_detail_client",
+      "target": "component_size_selector"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "component_product_detail_client",
+      "_tgt": "component_share_button",
+      "source": "component_product_detail_client",
+      "target": "component_share_button"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_product_detail_client",
+      "_tgt": "store_cart",
+      "source": "component_product_detail_client",
+      "target": "store_cart"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "component_product_detail_client",
+      "_tgt": "store_wishlist",
+      "source": "component_product_detail_client",
+      "target": "store_wishlist"
+    },
+    {
+      "relation": "renders",
+      "confidence": "EXTRACTED",
+      "_src": "component_filter_panel",
+      "_tgt": "ui_slider",
+      "source": "component_filter_panel",
+      "target": "ui_slider"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "service_product",
+      "_tgt": "provider_interface",
+      "source": "service_product",
+      "target": "provider_interface"
+    },
+    {
+      "relation": "calls",
+      "confidence": "EXTRACTED",
+      "_src": "action_payment",
+      "_tgt": "service_order",
+      "source": "service_order",
+      "target": "action_payment"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "api_razorpay_webhook",
+      "_tgt": "service_order",
+      "source": "service_order",
+      "target": "api_razorpay_webhook"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "_src": "provider_interface",
+      "_tgt": "provider_cj",
+      "source": "provider_interface",
+      "target": "provider_cj"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "_src": "provider_interface",
+      "_tgt": "provider_mock",
+      "source": "provider_interface",
+      "target": "provider_mock"
+    },
+    {
+      "relation": "implements",
+      "confidence": "EXTRACTED",
+      "_src": "provider_interface",
+      "_tgt": "provider_supabase",
+      "source": "provider_interface",
+      "target": "provider_supabase"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "provider_cj",
+      "_tgt": "adapter_cj",
+      "source": "provider_cj",
+      "target": "adapter_cj"
+    },
+    {
+      "relation": "uses",
+      "confidence": "EXTRACTED",
+      "_src": "sync_cj",
+      "_tgt": "provider_cj",
+      "source": "provider_cj",
+      "target": "sync_cj"
+    },
+    {
+      "relation": "imports",
+      "confidence": "INFERRED",
+      "_src": "lib_utils",
+      "_tgt": "lib_nextjs",
+      "source": "lib_utils",
+      "target": "lib_nextjs"
+    }
+  ]
+}
